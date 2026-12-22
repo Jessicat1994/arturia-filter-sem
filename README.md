@@ -62,3 +62,4 @@ Pick one filter mode and one modulation source and stick with them for a week. I
 Arturia Filter Sem is a product of Arturia. Oberheim and SEM are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by Arturia.
 
 <!-- m:ec27be1a06 -->
+
